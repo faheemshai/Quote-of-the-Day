@@ -140,6 +140,9 @@ metadata:
     app: qotd
     tier: web
 spec:
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect
   to:
     kind: Service
     name: qotd-web
